@@ -1,0 +1,117 @@
+{
+  "cluster_id": "Syn1_0014_温病__累及肝_N1386",
+  "domain": "Syndrome",
+  "sample_size_N": 1386,
+  "supported_languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "fr",
+    "es"
+  ],
+  "locales": {
+    "zh-CN": {
+      "seo_title": "温病累及肝证候辨治规律横向统计综述：1386例证候计量学与配伍规律分析",
+      "seo_description": "基于1386例温病累及肝证候的横向统计综述：高热不退占25.0%、神昏谵语占15.7%为核心症状；清瘟败毒饮（34.8%）、清营汤（34.4%）、犀角地黄汤（33.0%）为主方；生地黄使用率77.1%、牡丹皮70.3%、赤芍64.8%；大椎穴应用率高达99.3%。系统揭示热盛动风、内闭外脱等传变规律与配伍特征。",
+      "seo_keywords": [
+        "温病累及肝",
+        "证候辨治规律",
+        "计量学分析",
+        "清瘟败毒饮",
+        "清营汤",
+        "热盛动风证",
+        "配伍规律",
+        "中医证候演化网络"
+      ],
+      "paper_title": "基于中医证候演化网络与计量学的温病累及肝类1386个证候辨治规律横向统计综述",
+      "summary": "本研究基于中医证候演化网络与计量学方法，对1386例温病累及肝类证候进行横向统计综述。症状维度显示高热不退（25.0%）、神昏谵语（15.7%）为核心表现，身热夜甚、抽搐痉厥、斑疹透露提示营血分病变特征。方剂维度以清瘟败毒饮（34.8%）、清营汤（34.4%）、犀角地黄汤（33.0%）为主，安宫牛黄丸（22.6%）用于神昏重症。药材维度生地黄（77.1%）、牡丹皮（70.3%）、赤芍（64.8%）、水牛角（61.5%）构成清热凉血核心药组。传变靶点集中于热盛动风证（9.6%）与内闭外脱证（6.6%）。针灸以大椎（99.3%）、曲池（88.2%）为主穴。研究系统揭示了温病累及肝的证治规律与配伍特征。",
+      "methodology_note": "采用病证大类×累及脏腑多维正交分组策略，以温病为病证大类、肝为累及脏腑构建研究矩阵。运用频次统计、构成比分析、证候演化网络建模与配伍关联规则挖掘等计量学方法，对症状、方剂、药材、传变靶点、混杂证型及腧穴六个维度进行量化表征，确保统计结果的可重复性与客观性。"
+    },
+    "zh-TW": {
+      "seo_title": "溫病累及肝證候辨治規律橫向統計綜述：1386例證候計量學與配伍規律分析",
+      "seo_description": "基於1386例溫病累及肝證候的橫向統計綜述：高熱不退佔25.0%、神昏譫語佔15.7%為核心症狀；清瘟敗毒飲（34.8%）、清營湯（34.4%）、犀角地黃湯（33.0%）為主方；生地黃使用率77.1%、牡丹皮70.3%、赤芍64.8%；大椎穴應用率高達99.3%。系統揭示熱盛動風、內閉外脫等傳變規律與配伍特徵。",
+      "seo_keywords": [
+        "溫病累及肝",
+        "證候辨治規律",
+        "計量學分析",
+        "清瘟敗毒飲",
+        "清營湯",
+        "熱盛動風證",
+        "配伍規律",
+        "中醫證候演化網路"
+      ],
+      "paper_title": "基於中醫證候演化網路與計量學的溫病累及肝類1386個證候辨治規律橫向統計綜述",
+      "summary": "本研究基於中醫證候演化網路與計量學方法，對1386例溫病累及肝類證候進行橫向統計綜述。症狀維度顯示高熱不退（25.0%）、神昏譫語（15.7%）為核心表現，身熱夜甚、抽搐痙厥、斑疹透露提示營血分病變特徵。方劑維度以清瘟敗毒飲（34.8%）、清營湯（34.4%）、犀角地黃湯（33.0%）為主，安宮牛黃丸（22.6%）用於神昏重症。藥材維度生地黃（77.1%）、牡丹皮（70.3%）、赤芍（64.8%）、水牛角（61.5%）構成清熱涼血核心藥組。傳變靶點集中於熱盛動風證（9.6%）與內閉外脫證（6.6%）。針灸以大椎（99.3%）、曲池（88.2%）為主穴。研究系統揭示了溫病累及肝的證治規律與配伍特徵。",
+      "methodology_note": "採用病證大類×累及臟腑多維正交分組策略，以溫病為病證大類、肝為累及臟腑構建研究矩陣。運用頻次統計、構成比分析、證候演化網路建模與配伍關聯規則挖掘等計量學方法，對症狀、方劑、藥材、傳變靶點、混雜證型及腧穴六個維度進行量化表徵，確保統計結果的可重複性與客觀性。"
+    },
+    "en": {
+      "seo_title": "Warm Disease with Liver Involvement: Statistical Review of 1,386 Syndromes and Herb Compatibility Patterns",
+      "seo_description": "Cross-sectional statistical review of 1,386 warm disease syndromes involving the liver: high fever (25.0%) and delirium (15.7%) dominate symptoms; Qingwen Baidu Decoction (34.8%), Qingying Decoction (34.4%), and Xijiao Dihuang Decoction (33.0%) lead formulas; Rehmannia (77.1%) and Moutan (70.3%) top herbs; Dazhui (GV14) applied in 99.3% of acupuncture cases.",
+      "seo_keywords": [
+        "warm disease liver involvement",
+        "TCM syndrome statistics",
+        "Qingwen Baidu Decoction",
+        "herb compatibility patterns",
+        "syndrome evolution network",
+        "heat stirring wind syndrome",
+        "ying-blood level",
+        "quantitative TCM research"
+      ],
+      "paper_title": "A Cross-Sectional Statistical Review of 1,386 Warm Disease Syndromes Involving the Liver Based on TCM Syndrome Evolution Network and Econometric Analysis",
+      "summary": "This study applies TCM syndrome evolution network modeling and econometric methods to conduct a cross-sectional statistical review of 1,386 warm disease syndromes involving the liver. Symptom analysis identifies high fever (25.0%) and delirium (15.7%) as core manifestations, with nocturnal fever, convulsions, and macular eruptions indicating ying-blood level pathology. Formula analysis shows Qingwen Baidu Decoction (34.8%), Qingying Decoction (34.4%), and Xijiao Dihuang Decoction (33.0%) as primary treatments, with Angong Niuhuang Pills (22.6%) for severe delirium. Herb analysis reveals Rehmannia (77.1%), Moutan (70.3%), Red Peony (64.8%), and Water Buffalo Horn (61.5%) as the core heat-clearing and blood-cooling group. Transmission targets concentrate on heat-stirring wind syndrome (9.6%) and internal closure with external collapse (6.6%). Acupuncture is dominated by Dazhui (99.3%) and Quchi (88.2%).",
+      "methodology_note": "A multidimensional orthogonal grouping strategy based on disease category × involved zang-fu organ was employed, constructing a research matrix with warm disease as the category and liver as the involved organ. Econometric methods including frequency statistics, composition ratio analysis, syndrome evolution network modeling, and compatibility association rule mining were applied across six dimensions—symptoms, formulas, herbs, transmission targets, confounding syndromes, and acupoints—to ensure reproducibility and objectivity."
+    },
+    "ja": {
+      "seo_title": "温病の肝波及証候1,386例の統計的レビュー：弁証論治規則と配合パターン解析",
+      "seo_description": "温病で肝に波及した1,386例の証候を横断的に統計解析。高熱不退（25.0%）、神昏譫語（15.7%）が主要症状。清瘟敗毒飲（34.8%）、清営湯（34.4%）、犀角地黄湯（33.0%）が代表方剤。生地黄（77.1%）、牡丹皮（70.3%）、赤芍（64.8%）が核心生薬。大椎穴の適用率は99.3%。熱盛動風証・内閉外脱証への伝変規則を体系的に解明。",
+      "seo_keywords": [
+        "温病 肝波及",
+        "証候弁証論治",
+        "計量学解析",
+        "清瘟敗毒飲",
+        "清営湯",
+        "熱盛動風証",
+        "配合規則",
+        "中医証候ネットワーク"
+      ],
+      "paper_title": "中医証候進化ネットワークと計量学に基づく温病肝波及類1,386証候の弁証論治規則に関する横断的統計レビュー",
+      "summary": "本研究は中医証候進化ネットワークと計量学手法を用い、温病で肝に波及した1,386例の証候を横断的に統計レビューした。症状次元では高熱不退（25.0%）、神昏譫語（15.7%）が核心的表现であり、身熱夜甚・抽搐痙厥・斑疹透露は営血分病変の特徴を示す。方剤次元では清瘟敗毒飲（34.8%）、清営湯（34.4%）、犀角地黄湯（33.0%）が主方であり、安宮牛黄丸（22.6%）は神昏重症に用いられる。生薬次元では生地黄（77.1%）、牡丹皮（70.3%）、赤芍（64.8%）、水牛角（61.5%）が清熱涼血の核心薬群を構成する。伝変標的は熱盛動風証（9.6%）と内閉外脱証（6.6%）に集中。鍼灸は大椎（99.3%）、曲池（88.2%）が主穴である。",
+      "methodology_note": "病証大類×波及臓腑の多次元直交グループ化戦略を採用し、温病を病証大類、肝を波及臓腑として研究マトリクスを構築。頻度統計、構成比分析、証候進化ネットワークモデリング、配合関連規則マイニング等の計量学手法を、症状・方剤・生薬・伝変標的・混雑証型・腧穴の6次元に適用し、統計結果の再現性と客観性を確保した。"
+    },
+    "fr": {
+      "seo_title": "Maladie Chaleur avec Atteinte du Foie : Revue Statistique de 1 386 Syndromes et Règles de Compatibilité des Plantes",
+      "seo_description": "Revue statistique transversale de 1 386 syndromes de maladie chaleur avec atteinte hépatique : fièvre élevée (25,0 %) et délire (15,7 %) dominent ; Qingwen Baidu Decoction (34,8 %), Qingying Decoction (34,4 %), Xijiao Dihuang Decoction (33,0 %) en tête ; Rehmannia (77,1 %) et Moutan (70,3 %) principaux ; Dazhui (GV14) appliqué dans 99,3 % des cas d'acupuncture.",
+      "seo_keywords": [
+        "maladie chaleur atteinte foie",
+        "statistiques syndromes MTC",
+        "Qingwen Baidu Decoction",
+        "compatibilité plantes médicinales",
+        "réseau évolution syndromes",
+        "syndrome vent agité chaleur",
+        "niveau ying-sang",
+        "recherche quantitative MTC"
+      ],
+      "paper_title": "Revue statistique transversale de 1 386 syndromes de maladie chaleur avec atteinte du foie basée sur le réseau d'évolution des syndromes de MTC et l'analyse économétrique",
+      "summary": "Cette étude applique la modélisation du réseau d'évolution des syndromes de MTC et des méthodes économétriques pour réaliser une revue statistique transversale de 1 386 syndromes de maladie chaleur avec atteinte du foie. L'analyse des symptômes identifie la fièvre élevée (25,0 %) et le délire (15,7 %) comme manifestations centrales, avec fièvre nocturne, convulsions et éruptions maculeuses indiquant une pathologie du niveau ying-sang. L'analyse des formules montre Qingwen Baidu Decoction (34,8 %), Qingying Decoction (34,4 %) et Xijiao Dihuang Decoction (33,0 %) comme traitements principaux, avec Angong Niuhuang Pills (22,6 %) pour le délire sévère. L'analyse des plantes révèle Rehmannia (77,1 %), Moutan (70,3 %), Red Peony (64,8 %) et Water Buffalo Horn (61,5 %) comme groupe central de clarification-chaleur et rafraîchissement-sang. Les cibles de transmission se concentrent sur le syndrome de vent agité par chaleur (9,6 %) et la fermeture interne avec effondrement externe (6,6 %). L'acupuncture est dominée par Dazhui (99,3 %) et Quchi (88,2 %).",
+      "methodology_note": "Une stratégie de regroupement orthogonal multidimensionnel basée sur la catégorie de maladie × organe zang-fu atteint a été employée, construisant une matrice de recherche avec la maladie chaleur comme catégorie et le foie comme organe atteint. Des méthodes économétriques incluant statistiques de fréquence, analyse des ratios de composition, modélisation du réseau d'évolution des syndromes et exploration de règles d'association de compatibilité ont été appliquées sur six dimensions—symptômes, formules, plantes, cibles de transmission, syndromes confusionnels et acupoints—pour garantir la reproductibilité et l'objectivité."
+    },
+    "es": {
+      "seo_title": "Enfermedad Calor con Afectación Hepática: Revisión Estadística de 1.386 Síndromes y Reglas de Compatibilidad de Hierbas",
+      "seo_description": "Revisión estadística transversal de 1.386 síndromes de enfermedad calor con afectación hepática: fiebre alta (25,0%) y delirio (15,7%) dominan; Qingwen Baidu Decoction (34,8%), Qingying Decoction (34,4%), Xijiao Dihuang Decoction (33,0%) lideran fórmulas; Rehmannia (77,1%) y Moutan (70,3%) principales hierbas; Dazhui (GV14) aplicado en 99,3% de casos de acupuntura.",
+      "seo_keywords": [
+        "enfermedad calor afectación hígado",
+        "estadísticas síndromes MTC",
+        "Qingwen Baidu Decoction",
+        "compatibilidad hierbas medicinales",
+        "red evolución síndromes",
+        "síndrome viento agitado calor",
+        "nivel ying-sangre",
+        "investigación cuantitativa MTC"
+      ],
+      "paper_title": "Revisión estadística transversal de 1.386 síndromes de enfermedad calor con afectación hepática basada en la red de evolución de síndromes de MTC y análisis econométrico",
+      "summary": "Este estudio aplica el modelado de la red de evolución de síndromes de MTC y métodos econométricos para realizar una revisión estadística transversal de 1.386 síndromes de enfermedad calor con afectación hepática. El análisis de síntomas identifica fiebre alta (25,0%) y delirio (15,7%) como manifestaciones centrales, con fiebre nocturna, convulsiones y erupciones maculares que indican patología del nivel ying-sangre. El análisis de fórmulas muestra Qingwen Baidu Decoction (34,8%), Qingying Decoction (34,4%) y Xijiao Dihuang Decoction (33,0%) como tratamientos principales, con Angong Niuhuang Pills (22,6%) para delirio grave. El análisis de hierbas revela Rehmannia (77,1%), Moutan (70,3%), Red Peony (64,8%) y Water Buffalo Horn (61,5%) como grupo central de limpieza de calor y enfriamiento de sangre. Los objetivos de transmisión se concentran en el síndrome de viento agitado por calor (9,6%) y el cierre interno con colapso externo (6,6%). La acupuntura está dominada por Dazhui (99,3%) y Quchi (88,2%).",
+      "methodology_note": "Se empleó una estrategia de agrupación ortogonal multidimensional basada en categoría de enfermedad × órgano zang-fu afectado, construyendo una matriz de investigación con enfermedad calor como categoría y hígado como órgano afectado. Se aplicaron métodos econométricos incluyendo estadísticas de frecuencia, análisis de proporciones de composición, modelado de red de evolución de síndromes y minería de reglas de asociación de compatibilidad en seis dimensiones—síntomas, fórmulas, hierbas, objetivos de transmisión, síndromes de confusión y acupuntos—para garantizar la reproducibilidad y objetividad."
+    }
+  }
+}
